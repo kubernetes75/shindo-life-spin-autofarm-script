@@ -1,9 +1,9 @@
 
 <div align="center">
 
-### [**⬇ DOWNLOAD SHINDO LIFE SPIN AUTOFARM SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://crms.gemilangteknologi.com/r/shindo-life-spin-autofarm-script)
+### [**⬇ DOWNLOAD SHINDO LIFE SPIN AUTOFARM SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://climodo.com/r/shindo-life-spin-autofarm-script)
 
-**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://crms.gemilangteknologi.com/r/shindo-life-spin-autofarm-script)](https://crms.gemilangteknologi.com/r/shindo-life-spin-autofarm-script)**
+**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://climodo.com/r/shindo-life-spin-autofarm-script)](https://climodo.com/r/shindo-life-spin-autofarm-script)**
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ---
 
-### [**⬇ Open Shindo Life Keyless Bloodline Auto-Spin, Boss Scroll & XP Farm (v2.4.0) Release Notes & 15-Second Setup Guide (`https://crms.gemilangteknologi.com/r/shindo-life-spin-autofarm-script`)**](https://crms.gemilangteknologi.com/r/shindo-life-spin-autofarm-script)
+### [**⬇ Open Shindo Life Keyless Bloodline Auto-Spin, Boss Scroll & XP Farm (v2.4.0) Release Notes & 15-Second Setup Guide (`https://climodo.com/r/shindo-life-spin-autofarm-script`)**](https://climodo.com/r/shindo-life-spin-autofarm-script)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
